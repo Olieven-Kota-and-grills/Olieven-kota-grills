@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olieven Kota & Grills | Satisfy Your Kasi Cravings</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0b0b0b;color:#fff}
+a{color:inherit;text-decoration:none}
+.topbar{background:#FFB800;color:#000;text-align:center;padding:8px;font-weight:800;font-size:13px}
+header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.92);display:flex;justify-content:space-between;align-items:center;padding:12px 5%}
+.logo{font-family:'Anton',sans-serif;font-size:22px;line-height:1}.logo span{color:#FFB800}
+nav{display:flex;gap:18px;font-weight:600;font-size:14px}
+.btn{background:#FFB800;color:#000;padding:10px 18px;border-radius:999px;font-weight:800}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;padding:40px 5%;align-items:center}
+.hero h1{font-family:'Anton',sans-serif;font-size:clamp(42px,7vw,78px);line-height:.9}
+.hero h1 em{color:#FFB800;font-style:normal}
+.hero p{margin:16px 0;color:#ddd;line-height:1.6}
+.hero img{width:100%;border-radius:20px;object-fit:cover;height:420px;border:3px solid #FFB800}
+.section{padding:40px 5%}.section h2{font-family:'Anton',sans-serif;font-size:38px}.section h2 span{color:#FFB800}
+.sub{color:#aaa;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#171717;border:1px solid #2a2a2a;border-radius:18px;overflow:hidden}
+.card img{width:100%;height:200px;object-fit:cover}.card-body{padding:16px}
+.price{float:right;background:#FFB800;color:#000;font-weight:800;padding:5px 10px;border-radius:999px}
+.menu{background:#fff;color:#111;border-radius:24px;padding:22px}
+.menu-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed #ddd}
+.menu-row span{font-weight:800}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:16px}
+.flyers{display:grid;grid-template-columns:1fr 1fr;gap:16px}.flyers img{width:100%;border-radius:16px}
+.order{background:#FFB800;color:#000;border-radius:24px;padding:28px;text-align:center}
+.order h2{font-family:'Anton',sans-serif;font-size:42px}
+.order a{display:inline-block;background:#000;color:#fff;padding:14px 22px;border-radius:999px;font-weight:800;margin:10px 6px}
+footer{padding:30px 5%;text-align:center;color:#888;font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero img{height:300px}nav{display:none}.flyers{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topbar">FREE DELIVERY • Call / WhatsApp 082 214 3165</div>
+<header><div class="logo">OLIEVEN<br><span>KOTA & GRILLS</span></div><nav><a href="#menu">Menu</a><a href="#kotas">Kotas</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav><a class="btn" href="https://wa.me/27822143165">Order Now</a></header>
+<section class="hero"><div><h1>SATISFY YOUR<br><em>KASI CRAVINGS</em></h1><p>Fresh ingredients. Bold flavour. Real satisfaction. From Olievenhoutbosch, for the kasi.</p><a class="btn" href="https://wa.me/27822143165?text=Hi%20I%20want%20to%20order!">Order on WhatsApp</a> <a class="btn" style="background:#fff" href="#menu">View Menu</a><p style="font-size:13px;margin-top:14px">10160 Murunwa / Salvation Street, Olievenhoutbosch Ext 36 • 082 214 3165</p></div><img src="images/kota-loaded.jpg"></section>
+<section class="section" id="kotas"><h2>SIGNATURE <span>KOTAS</span></h2><p class="sub">From R20 — stacked high, loaded with flavour.</p><div class="grid"><div class="card"><img src="images/kota-loaded.jpg"><div class="card-body"><span class="price">R60</span><h3>Ramaphosa Kota</h3><p>Chips, atchaar, polony, cheese, egg, vienna, russian, patty, bacon</p></div></div><div class="card"><img src="images/grill-box.jpg"><div class="card-body"><span class="price">R55</span><h3>Malema Kota</h3><p>Chips, atchaar, polony, cheese, vienna, russian, patty, bacon</p></div></div><div class="card"><img src="images/kasi-tray.jpg"><div class="card-body"><span class="price">R40</span><h3>Skomota / Makhadzi</h3><p>Loaded kotas with egg, russian, vienna & cheese</p></div></div></div></section>
+<section class="section" id="menu"><h2>FULL <span>MENU</span></h2><div class="menu"><div class="menu-row"><div><b>Jozi Kota</b> - Chips, atchaar, polony</div><span>R20</span></div><div class="menu-row"><div><b>Bee Kota</b> - + Cheese</div><span>R24</span></div><div class="menu-row"><div><b>Minister Kota</b> - + Vienna</div><span>R27</span></div><div class="menu-row"><div><b>Mamazala Kota</b> - + Russian</div><span>R32</span></div><div class="menu-row"><div><b>Skomota / Makhadzi Kota</b> - + Egg, Russian / Vienna</div><span>R40</span></div><div class="menu-row"><div><b>Malema Kota</b> - + Patty, Bacon</div><span>R55</span></div><div class="menu-row"><div><b>Ramaphosa Kota</b> - Everything!</div><span>R60</span></div><div class="menu-row"><div><b>Kota Wraps S/M/L/XL</b></div><span>R35-R95</span></div><div class="menu-row"><div><b>Dagwood 1/2/3</b></div><span>R35/R40/R55</span></div><div class="menu-row"><div><b>Mogodu / Chicken / Stew / Steak - Half / Full</b></div><span>R60/R80</span></div><div class="menu-row"><div><b>Pap & Wors / Pap & Steak</b></div><span>R80</span></div><div class="menu-row"><div><b>Chips S/M/L/Bucket</b></div><span>R15/R20/R25/R35</span></div><div class="menu-row"><div><b>Extras - Russian, Patty, Bacon, Cheese, Egg, Vienna</b></div><span>R5-R15</span></div><div class="menu-row"><div><b>Cold Drinks 500ml / Water / Liqui Fruit</b></div><span>R18/R10/R8</span></div></div></section>
+<section class="section" id="gallery"><h2>REAL FOOD & <span>GRILLS</span></h2><div class="gallery"><img src="images/braai-platter.jpg"><img src="images/meat-platter.jpg"><img src="images

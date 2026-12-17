@@ -4,86 +4,55 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Olieven Kota & Grills - Click To Order</title>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:Inter,sans-serif;background:#0b0b0b;color:#fff}
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Arial,sans-serif;background:#0b0b0b;color:#fff}
 .topbar{background:#FFB800;color:#000;text-align:center;padding:9px;font-weight:800;font-size:13px}
 header{position:sticky;top:0;z-index:99;background:#000;display:flex;justify-content:space-between;align-items:center;padding:12px 5%;border-bottom:2px solid #FFB800}
-.logo{font-family:Anton,sans-serif;font-size:22px;line-height:1}.logo span{color:#FFB800}
-.btn{background:#25D366;color:#fff;padding:11px 18px;border-radius:999px;font-weight:800;text-decoration:none;display:inline-block}
-.hero{padding:30px 5%;text-align:center}
-.hero h1{font-family:Anton,sans-serif;font-size:clamp(44px,8vw,72px);line-height:.9}.hero h1 em{color:#FFB800;font-style:normal}
-.hero p{color:#ddd;margin:12px 0 18px}
-.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0 22px}
-.filter{background:#222;border:1px solid #333;color:#fff;padding:9px 16px;border-radius:999px;font-weight:700;cursor:pointer}
-.filter.active{background:#FFB800;color:#000}
-.section{padding:20px 5% 10px}.section h2{font-family:Anton,sans-serif;font-size:36px}.section h2 span{color:#FFB800}.sub{color:#aaa;margin-bottom:16px}
+.logo{font-size:22px;font-weight:900;line-height:1}.logo span{color:#FFB800}
+.btn{background:#25D366;color:#fff;padding:11px 18px;border-radius:999px;font-weight:800;text-decoration:none}
+.hero{padding:30px 5%;text-align:center}.hero h1{font-size:48px;line-height:.9}.hero h1 em{color:#FFB800;font-style:normal}
+.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.filter{background:#222;border:2px solid #333;color:#fff;padding:10px 18px;border-radius:999px;font-weight:800;cursor:pointer}
+.filter.active{background:#FFB800;color:#000;border-color:#FFB800}
+.section{padding:20px 5%}.section h2{font-size:32px}.section h2 span{color:#FFB800}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:#1a1a1a;border:1px solid #2c2c2c;border-radius:20px;overflow:hidden}
-.card a{color:#fff;text-decoration:none}
-.card img{width:100%;height:220px;object-fit:cover;display:block}
-.card-body{padding:16px}.row{display:flex;justify-content:space-between;align-items:center}.price{background:#FFB800;color:#000;font-weight:800;padding:6px 12px;border-radius:999px}
-.card-body p{color:#bbb;font-size:14px;margin:8px 0 12px;line-height:1.5}
-.order-btn{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:12px;font-weight:800;text-decoration:none;font-size:16px}
-.order-btn:active{transform:scale(.98)}
-.badge{position:absolute;background:#FF3B30;color:#fff;font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px;margin:10px}
-.img-wrap{position:relative}
-.fullmenu{background:#fff;color:#111;border-radius:22px;padding:20px;margin:20px 5%}
-.fullmenu h3{font-family:Anton,sans-serif;font-size:26px}.mrow{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed #ddd}.mrow span{font-weight:800}.mrow a{background:#25D366;color:#fff;padding:6px 12px;border-radius:999px;font-size:12px;text-decoration:none;margin-left:8px}
-.orderbar{position:fixed;bottom:0;left:0;right:0;background:#FFB800;color:#000;text-align:center;padding:12px;font-weight:800;z-index:99}
-.orderbar a{color:#000}
-footer{padding:30px 5% 80px;text-align:center;color:#888;font-size:13px}
-@media(max-width:600px){.card img{height:200px}}
+.card{background:#1a1a1a;border-radius:20px;overflow:hidden}.card img{width:100%;height:220px;object-fit:cover}
+.card-body{padding:16px}.row{display:flex;justify-content:space-between}.price{background:#FFB800;color:#000;font-weight:800;padding:6px 12px;border-radius:999px}
+.order-btn{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:12px;font-weight:800;text-decoration:none;margin-top:10px}
+.hidden{display:none!important}
+.orderbar{position:fixed;bottom:0;left:0;right:0;background:#FFB800;text-align:center;padding:13px;font-weight:900;z-index:99}.orderbar a{color:#000;text-decoration:none}
+footer{padding:30px 5% 80px;text-align:center;color:#888}
 </style>
 </head>
 <body>
-<div class="topbar">🔥 FREE DELIVERY • TAP ANY PICTURE TO ORDER • 082 214 3165</div>
-<header><div class="logo">OLIEVEN<br><span>KOTA & GRILLS</span></div><a class="btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order!">💬 Order Now</a></header>
-
-<div class="hero">
-<h1>TAP A PICTURE<br><em>TO ORDER IT</em></h1>
-<p>See it. Tap it. We make it. 👇 Every picture below orders that exact food on WhatsApp.</p>
-<div class="filters"><span class="filter active">All</span><span class="filter">Kotas</span><span class="filter">Grills</span><span class="filter">Wraps</span><span class="filter">Plates</span></div>
-</div>
-
-<!-- KOTAS - CLICKABLE PICTURES -->
-<div class="section"><h2>🍔 SIGNATURE <span>KOTAS</span></h2><p class="sub">Tap the picture to order that kota on WhatsApp.</p>
-<div class="grid">
-<div class="card"><div class="img-wrap"><span class="badge">🔥 BEST SELLER</span><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20RAMAPHOSA%20KOTA%20R60"><img src="images/kota-loaded.jpg"></a></div><div class="card-body"><div class="row"><h3>Ramaphosa Kota 👑</h3><span class="price">R60</span></div><p>Chips, atchaar, polony, cheese, egg, vienna, russian, burger patty, bacon, lettuce</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20RAMAPHOSA%20KOTA%20R60">🛒 ORDER THIS - R60</a></div></div>
-<div class="card"><div class="img-wrap"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20MALEMA%20KOTA%20R55"><img src="images/grill-box.jpg"></a></div><div class="card-body"><div class="row"><h3>Malema Kota</h3><span class="price">R55</span></div><p>Chips, atchaar, polony, cheese, vienna, russian, burger patty, bacon, lettuce</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20MALEMA%20KOTA%20R55">🛒 ORDER THIS - R55</a></div></div>
-<div class="card"><div class="img-wrap"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20SKOMOTA%20KOTA%20R40"><img src="images/kasi-tray.jpg"></a></div><div class="card-body"><div class="row"><h3>Skomota Kota</h3><span class="price">R40</span></div><p>Chips, atchaar, polony, cheese, egg, russian, lettuce - loaded & juicy</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20SKOMOTA%20KOTA%20R40">🛒 ORDER THIS - R40</a></div></div>
-<div class="card"><div class="img-wrap"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20MAKHADZI%20KOTA%20R40"><img src="images/flyer-kota.jpg"></a></div><div class="card-body"><div class="row"><h3>Makhadzi Kota</h3><span class="price">R40</span></div><p>Chips, atchaar, polony, cheese, vienna, russian, lettuce</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20MAKHADZI%20KOTA%20R40">🛒 ORDER THIS - R40</a></div></div>
-<div class="card"><div class="img-wrap"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20JOZI%20KOTA%20R20"><img src="images/kota-loaded.jpg"></a></div><div class="card-body"><div class="row"><h3>Jozi Kota</h3><span class="price">R20</span></div><p>Chips, atchaar, polony, lettuce - classic kasi start</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20JOZI%20KOTA%20R20">🛒 ORDER THIS - R20</a></div></div>
-<div class="card"><div class="img-wrap"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20MINISTER%20KOTA%20R27"><img src="images/grill-box.jpg"></a></div><div class="card-body"><div class="row"><h3>Minister Kota</h3><span class="price">R27</span></div><p>Chips, atchaar, polony, cheese, vienna, lettuce</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20MINISTER%20KOTA%20R27">🛒 ORDER THIS - R27</a></div></div>
+<div class="topbar">FREE DELIVERY • TAP ANY PICTURE TO ORDER • 082 214 3165</div>
+<header><div class="logo">OLIEVEN<br><span>KOTA & GRILLS</span></div><a class="btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order!">Order Now</a></header>
+<div class="hero"><h1>TAP A PICTURE<br><em>TO ORDER IT</em></h1><p>See it. Tap it. We make it.</p>
+<div class="filters">
+<button class="filter active" onclick="show('all',this)">All</button>
+<button class="filter" onclick="show('kota',this)">Kotas</button>
+<button class="filter" onclick="show('grill',this)">Grills</button>
+<button class="filter" onclick="show('plate',this)">Plates</button>
 </div></div>
 
-<!-- GRILLS - CLICKABLE -->
-<div class="section"><h2>🔥 GRILLS & <span>PLATTERS</span></h2><p class="sub">Fresh off the fire. Tap picture to order.</p>
-<div class="grid">
-<div class="card"><div class="img-wrap"><span class="badge">FAMILY SIZE</span><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20FAMILY%20BRAAI%20PLATTER"><img src="images/braai-platter.jpg"></a></div><div class="card-body"><div class="row"><h3>Family Braai Platter</h3><span class="price">R80+</span></div><p>Boerewors, chicken, chops, steak, pap & sides - for sharing</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20FAMILY%20BRAAI%20PLATTER">🛒 ORDER THIS PLATTER</a></div></div>
-<div class="card"><div class="img-wrap"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20MEAT%20PLATTER"><img src="images/meat-platter.jpg"></a></div><div class="card-body"><div class="row"><h3>Meat Platter</h3><span class="price">R80+</span></div><p>Steak, chops, boerewors, chicken - grilled to perfection</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20MEAT%20PLATTER">🛒 ORDER THIS PLATTER</a></div></div>
-<div class="card"><div class="img-wrap"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20CHICKEN%20%2B%20PAP%20R80"><img src="images/chicken-pap.jpg"></a></div><div class="card-body"><div class="row"><h3>Chicken + Pap</h3><span class="price">R80</span></div><p>Grilled chicken, pap, chakalaka & veg - proper kasi plate</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20CHICKEN%20%2B%20PAP%20R80">🛒 ORDER THIS - R80</a></div></div>
-<div class="card"><div class="img-wrap"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20KASI%20TRAY"><img src="images/kasi-tray.jpg"></a></div><div class="card-body"><div class="row"><h3>Kasi Tray</h3><span class="price">R60</span></div><p>Chips, wors, chicken, atchaar - the full kasi experience</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order%20KASI%20TRAY">🛒 ORDER THIS - R60</a></div></div>
+<div class="section"><div class="grid">
+<div class="card" data-cat="kota"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20RAMAPHOSA%20KOTA%20R60"><img src="images/kota-loaded.jpg"></a><div class="card-body"><div class="row"><h3>Ramaphosa Kota</h3><span class="price">R60</span></div><p>Chips, atchaar, polony, cheese, egg, vienna, russian, patty, bacon</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20RAMAPHOSA%20KOTA%20R60">ORDER THIS - R60</a></div></div>
+<div class="card" data-cat="kota"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20MALEMA%20KOTA%20R55"><img src="images/grill-box.jpg"></a><div class="card-body"><div class="row"><h3>Malema Kota</h3><span class="price">R55</span></div><p>Chips, atchaar, polony, cheese, vienna, russian, patty, bacon</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20MALEMA%20KOTA%20R55">ORDER THIS - R55</a></div></div>
+<div class="card" data-cat="kota"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20SKOMOTA%20KOTA%20R40"><img src="images/kasi-tray.jpg"></a><div class="card-body"><div class="row"><h3>Skomota Kota</h3><span class="price">R40</span></div><p>Chips, atchaar, polony, cheese, egg, russian</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20SKOMOTA%20KOTA%20R40">ORDER THIS - R40</a></div></div>
+<div class="card" data-cat="grill"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20FAMILY%20BRAAI%20PLATTER"><img src="images/braai-platter.jpg"></a><div class="card-body"><div class="row"><h3>Family Braai Platter</h3><span class="price">R80+</span></div><p>Boerewors, chicken, chops, steak, pap & sides</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20FAMILY%20BRAAI%20PLATTER">ORDER PLATTER</a></div></div>
+<div class="card" data-cat="grill"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20MEAT%20PLATTER"><img src="images/meat-platter.jpg"></a><div class="card-body"><div class="row"><h3>Meat Platter</h3><span class="price">R80+</span></div><p>Steak, chops, boerewors, chicken</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20MEAT%20PLATTER">ORDER PLATTER</a></div></div>
+<div class="card" data-cat="plate"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20CHICKEN%20PAP%20R80"><img src="images/chicken-pap.jpg"></a><div class="card-body"><div class="row"><h3>Chicken + Pap</h3><span class="price">R80</span></div><p>Grilled chicken, pap, chakalaka</p><a class="order-btn" href="https://wa.me/27822143165?text=Hi!%20I%20want%20CHICKEN%20PAP%20R80">ORDER THIS - R80</a></div></div>
 </div></div>
-
-<!-- FULL MENU WITH ORDER LINKS -->
-<div class="fullmenu"><h3>📋 FULL MENU - TAP ORDER NEXT TO ANY ITEM</h3>
-<div class="mrow"><b>Jozi Kota</b><span>R20 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Jozi%20Kota%20R20">ORDER →</a></span></div>
-<div class="mrow"><b>Bee Kota</b><span>R24 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Bee%20Kota%20R24">ORDER →</a></span></div>
-<div class="mrow"><b>Minister Kota</b><span>R27 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Minister%20Kota%20R27">ORDER →</a></span></div>
-<div class="mrow"><b>Mamazala Kota</b><span>R32 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Mamazala%20Kota%20R32">ORDER →</a></span></div>
-<div class="mrow"><b>Skomota Kota</b><span>R40 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Skomota%20Kota%20R40">ORDER →</a></span></div>
-<div class="mrow"><b>Makhadzi Kota</b><span>R40 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Makhadzi%20Kota%20R40">ORDER →</a></span></div>
-<div class="mrow"><b>Malema Kota</b><span>R55 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Malema%20Kota%20R55">ORDER →</a></span></div>
-<div class="mrow"><b>Ramaphosa Kota</b><span>R60 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Ramaphosa%20Kota%20R60">ORDER →</a></span></div>
-<div class="mrow"><b>Kota Wrap / Chicken Wrap</b><span>R35-R55 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20a%20Wrap">ORDER →</a></span></div>
-<div class="mrow"><b>Dagwood 1 / 2 / 3</b><span>R35/R40/R55 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20a%20Dagwood">ORDER →</a></span></div>
-<div class="mrow"><b>Pap + Chicken / Steak / Mogodu</b><span>R80 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Pap%20%2B%20Meat%20R80">ORDER →</a></span></div>
-<div class="mrow"><b>Chips S / M / L / Bucket</b><span>R15/R20/R25/R35 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20Chips">ORDER →</a></span></div>
-<div class="mrow"><b>Cold Drink 500ml</b><span>R18 <a href="https://wa.me/27822143165?text=Hi!%20I%20want%20a%20Cold%20Drink">ORDER →</a></span></div>
-</div>
-
-<div class="orderbar"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order!">💬 TAP TO ORDER ON WHATSAPP - 082 214 3165</a></div>
-<footer>© 2026 Olieven Kota & Grills • 10160 Murunwa / Salvation Street, Olievenhoutbosch Ext 36 • FREE Delivery</footer>
+<div class="orderbar"><a href="https://wa.me/27822143165?text=Hi!%20I%20want%20to%20order!">TAP TO ORDER ON WHATSAPP - 082 214 3165</a></div>
+<footer>10160 Murunwa / Salvation Street, Olievenhoutbosch Ext 36 • FREE Delivery</footer>
+<script>
+function show(cat, btn){
+  document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.card').forEach(c=>{
+    if(cat==='all' || c.dataset.cat===cat){c.classList.remove('hidden')}else{c.classList.add('hidden')}
+  });
+}
+</script>
 </body>
 </html>
